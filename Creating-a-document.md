@@ -13,3 +13,5 @@ to use the current working directory as a root of the document workspace. This c
 - `kodb.yaml`: This is a YAML file that holds all your document's configuration. It serves the purpose as Pandoc's YAML file, but with some extensions specific to KODB.
 
 KODB also makes a `references.bib` file in the `assets` directory for you to place your references in. See [Citation](https://github.com/kmaasrud/kodb/wiki/Citation) for more details on this.
+
+As a rule, you should not manually create, rename or move files in the KODB document workspace - with the exception of adding files to the `assets` directory. Rather, you should let KODB handle the dirty work of maintaining the workspace, and focus on what you're best at: Writing amazing content! However, you might notice that the document is a bit empty for the time being. To solve this, see [Adding new sections](https://github.com/kmaasrud/kodb/wiki/Adding-new-sections).
