@@ -12,3 +12,10 @@
 <li><a href="https://github.com/kmaasrud/kodb/wiki/Headings">Headings</a></li>
 </ul>
 </details>
+
+<details>
+<summary><b><a href="https://github.com/kmaasrud/kodb/wiki/Configuring-with-the-YAML-file">Configuring with the YAML file<a></b></summary>
+<ul>
+<li><a href="https://github.com/kmaasrud/kodb/wiki/Number-sections"><code>number-sections</code></a></li>
+</ul>
+</details>
