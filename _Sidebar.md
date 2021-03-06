@@ -1,6 +1,7 @@
 <details open>
 <summary><b>KODB commands</b></summary>
 <ul>
+<li><a href="https://github.com/kmaasrud/kodb/wiki/Creating-a-document">Creating a document</a></li>
 <li><a href="https://github.com/kmaasrud/kodb/wiki/Building-a-document">Building a document</a></li>
 </ul>
 </details>
