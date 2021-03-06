@@ -22,4 +22,4 @@
 </ul>
 </details>
 
-<a href="https://github.com/kmaasrud/kodb/wiki/Conventions">Conventions</a>
+<b><a href="https://github.com/kmaasrud/kodb/wiki/Conventions">Conventions</a></b>
