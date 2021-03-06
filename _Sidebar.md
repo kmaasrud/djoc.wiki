@@ -21,3 +21,5 @@
 <li><a href="https://github.com/kmaasrud/kodb/wiki/Number-sections"><code>number-sections</code></a></li>
 </ul>
 </details>
+
+<a href="https://github.com/kmaasrud/kodb/wiki/Conventions"><code>Conventions</code></a>
