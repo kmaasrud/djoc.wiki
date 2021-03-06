@@ -1,6 +1,6 @@
 There are two kinds of headings: [Setext](#setext-headers) and [ATX](#atx-headers). Both heading types can contain inline formatting, such as emphasis (see [Inline formatting](https://github.com/kmaasrud/kodb/wiki/Inline-formatting).
 
-**Note**: You, of course, choose to use whatever style you prefer, but as a convention, you should use [ATX headers](#atx-headers) when writing with KODB. This is because part of the reason for KODB's existance is collaboration purposes. Thus, to keep the mental overhead minimal, a common syntax choice should be made and followed by those who use the tool. See [Conventions](https://github.com/kmaasrud/kodb/wiki/Conventions) for more details.
+**Note**: You, of course, choose to use whatever style you prefer, but as a convention, you should use [ATX headers](#atx-headers) when writing with KODB. See [Conventions](https://github.com/kmaasrud/kodb/wiki/Conventions) for more details.
 
 ## ATX headers
 
