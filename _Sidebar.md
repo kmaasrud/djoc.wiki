@@ -4,6 +4,7 @@
 <li><a href="https://github.com/kmaasrud/kodb/wiki/Creating-a-document">Creating a document</a></li>
 <li><a href="https://github.com/kmaasrud/kodb/wiki/Adding-and-removing-sections">Adding and removing sections</a></li>
 <li><a href="https://github.com/kmaasrud/kodb/wiki/Building-a-document">Building a document</a></li>
+<li><a href="https://github.com/kmaasrud/kodb/wiki/Listing-the-document-structure">Listing the document structure</a></li>
 </ul>
 </details>
 
