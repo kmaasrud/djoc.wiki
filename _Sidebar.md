@@ -1,3 +1,5 @@
+<b><a href="https://github.com/kmaasrud/kodb/wiki/Installation">Installation</a></b>
+
 <details open>
 <summary><b>KODB commands</b></summary>
 <ul>
