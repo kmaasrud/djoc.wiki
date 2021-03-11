@@ -59,7 +59,7 @@ My other heading   {#foo}
 ---------------
 ```
 
-**Note**: All headers are automatically assigned an identifier corresponding to their [snake cased](https://en.wikipedia.org/wiki/Snake_case) title (e.g. `# This is my header!` will have the identifier `#this-is-my-header`).
+**Note**: All headers are automatically assigned an identifier corresponding to their slug cased title (e.g. `# This is my header!` will have the identifier `#this-is-my-header`).
 
 ## Linking and cross-referencing
 
