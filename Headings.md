@@ -25,7 +25,7 @@ I like several of their flavors of ice cream:
 #22, for example, and #5.
 ```
 
-Many Markdown implementations do not require a space between the opening #s of an ATX heading and the heading text, so that #5 bolt and #hashtag count as headings. With this extension, pandoc does require the space.
+In addition, many Markdown implementations do not require a space between the opening `#` signs of an ATX heading and the heading text, so that `#5` bolt and #hashtag count as headings. KODB and Pandoc does require the space.
 
 
 ## Setext headers
