@@ -67,7 +67,7 @@ These identifiers can be used to link to a header, e.g. `[look at this section](
 
 ### Avoid numbering of headers
 
-Headings with the class `unnumbered` will not be numbered, even if [`number-sections`](https://github.com/kmaasrud/kodb/wiki/number-sections) is specified. A single hyphen (`-`) in an attribute context is equivalent to this, so the following headers,
+Headings with the class `unnumbered` will not be numbered, even if [`numbersections`](https://github.com/kmaasrud/kodb/wiki/number-sections) is specified. A single hyphen (`-`) in an attribute context is equivalent to this, so the following headers,
 
 ```markdown
 # My heading {-}
