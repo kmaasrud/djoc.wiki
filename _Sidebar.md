@@ -11,7 +11,7 @@
 </details>
 
 <details>
-<summary><b>Using Pandoc's markdown</b></summary>
+<summary><b><a href="https://github.com/kmaasrud/kodb/wiki/Pandoc-Markdown">Using Pandoc's markdown</a></b></summary>
 <ul>
 <li><a href="https://github.com/kmaasrud/kodb/wiki/Paragraphs">Paragraphs</a></li>
 <li><a href="https://github.com/kmaasrud/kodb/wiki/Headings">Headings</a></li>
